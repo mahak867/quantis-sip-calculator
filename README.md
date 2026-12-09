@@ -80,15 +80,9 @@ npm run start
 
 ## Environment Variables
 
-This project does not require any environment variables to run locally.
+This project does not read any environment variables. All calculations run in the browser, so no `.env` file is needed to run, test or build it.
 
-If you add API keys or secrets in the future, create a `.env.local` file (never commit it) and use `.env.example` as a template:
-
-```bash
-cp .env.example .env.local
-```
-
-> `.env*` files are already excluded in `.gitignore`.
+If you add API keys or secrets in the future, put them in a `.env.local` file. Files matching `.env*` are already excluded in `.gitignore`, so they will not be committed.
 
 ---
 
