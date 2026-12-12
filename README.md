@@ -6,7 +6,7 @@ A clean, fast **Systematic Investment Plan (SIP) calculator** built with Next.js
 [![Tests](https://img.shields.io/badge/tests-35%20passed-brightgreen)](#running-tests)
 [![License](https://img.shields.io/badge/license-open%20source-blue)](#license)
 
-**[🚀 Live Demo](https://quantis-sip-calculator.vercel.app)**
+The hosted demo is offline for now. It runs locally in under a minute (see [Getting started](#getting-started)), and the screenshot below shows the app.
 
 ![Quantis SIP Calculator screenshot](https://raw.githubusercontent.com/mahak867/quantis-sip-calculator/main/public/screenshot.png)
 
